@@ -1,0 +1,30 @@
+# RAG chatbot for the UChicago MS-ADS website
+# Python 3.10+ recommended. Notebooks were developed on Google Colab.
+
+# --- Data collection (Notebook 01) ---
+playwright>=1.44
+beautifulsoup4>=4.12
+lxml>=5.2
+pypdf>=4.2
+requests>=2.31
+nest-asyncio>=1.6
+
+# --- Retrieval / RAG (Notebooks 02-03) ---
+chromadb>=0.5
+sentence-transformers>=3.0   # bge-large-en-v1.5 embeddings + bge-reranker-base
+rank-bm25>=0.2.2             # sparse BM25 for hybrid retrieval
+tiktoken>=0.7
+
+# --- Generation & evaluation ---
+openai>=1.30                 # used for the DeepSeek OpenAI-compatible endpoint
+anthropic>=0.34             # Claude Haiku LLM-as-judge
+tenacity>=8.3
+
+# --- App & utilities ---
+streamlit>=1.39
+pandas>=2.2
+matplotlib>=3.8
+tqdm>=4.66
+
+# --- Optional: agentic eval harness (Notebook 05) ---
+# proofagent-harness
